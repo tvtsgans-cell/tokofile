@@ -1,0 +1,1 @@
+let foods=['Bakso','Nasi goreng','Ayam geprek'];function draw(){chips.innerHTML=foods.map(x=>`<span class="chip">${x}</span>`).join('')}form.onsubmit=e=>{e.preventDefault();if(!food.value||foods.length>=8)return;foods.push(food.value);food.value='';draw()};pick.onclick=()=>{result.textContent=foods.length?foods[Math.floor(Math.random()*foods.length)]:'Add a meal first'};draw();
