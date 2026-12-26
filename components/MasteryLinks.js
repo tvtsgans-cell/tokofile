@@ -1,38 +1,49 @@
 import { ArrowUpRight } from "lucide-react";
-import FadeIn from "@/components/FadeIn";
 import { masteryLinks } from "@/data/masteryLinks";
+import "./mastery.css";
+
+const covers = {
+  "digital-product-mastery": {
+    photo: "product",
+    title: <>Digital Product<br /><em>Mastery</em></>
+  },
+  "generate-cashflow-unlimited": {
+    photo: "cashflow",
+    title: <>Generate<br /><em>Cashflow</em><br />Unlimited</>
+  },
+  "mastery-digital-sales": {
+    photo: "sales",
+    title: <><em>Mastery</em><br />Digital Sales</>
+  }
+};
 
 export default function MasteryLinks() {
   return (
-    <section id="mastery" className="mastery-section section-pad">
+    <section id="mastery" className="mastery-section section-pad" aria-labelledby="mastery-title">
       <div className="mastery-heading">
         <div>
           <div className="eyebrow">TOKOFILE MASTERY</div>
-          <h2>Build the product.<br />Master the sale.</h2>
+          <h2 id="mastery-title">Panduan bisnis digital</h2>
         </div>
-        <p>
-          Three focused links for people who want to go beyond downloading files:
-          learn how to create value, generate cashflow, and sell digital products better.
-        </p>
       </div>
-
       <div className="mastery-grid">
-        {masteryLinks.map((item, index) => (
-          <FadeIn key={item.id} delay={index * 0.05}>
-            <a href={item.url} target="_blank" rel="noreferrer" className="mastery-card">
-              <div className="mastery-card-top">
-                <span>{item.number}</span>
-                <ArrowUpRight size={23} />
-              </div>
-              <div>
-                <div className="eyebrow">{item.kicker}</div>
-                <h3>{item.title}</h3>
+        {masteryLinks.map(item => {
+          const { photo, title } = covers[item.id];
+          const heading = <h3 aria-label={item.title}>{title}</h3>;
+          return (
+            <a key={item.id} className={`mastery-card guide-${photo}`} href={`/checkout/${item.id}`}
+              aria-label={`Pilihan pembayaran ${item.title}`}>
+              <img src={`/mastery-${photo}.webp`} alt="" width="960" height="1280" loading="lazy" />
+              <div className="guide-number">Panduan {item.number}</div>
+              {photo !== "product" && heading}
+              <div className="guide-panel">
+                {photo === "product" && heading}
                 <p>{item.desc}</p>
+                <div className="guide-action">Lihat panduan <span><ArrowUpRight size={19} /></span></div>
               </div>
-              <div className="mastery-link-label">Open mastery link →</div>
             </a>
-          </FadeIn>
-        ))}
+          );
+        })}
       </div>
     </section>
   );

@@ -2,17 +2,17 @@ import PageIntro from "@/components/PageIntro";
 import SelectedWork from "@/components/SelectedWork";
 
 export const metadata = {
-  title: "Work",
-  description: "Selected TOKOFILE software and digital product work."
+  title: "Portofolio",
+  description: "Portofolio software dan produk digital TOKOFILE."
 };
 
 export default function WorkPage() {
   return (
     <main>
       <PageIntro
-        eyebrow="SELECTED WORK"
-        title="Products designed to make operations clearer."
-        description="A mix of retail, education, booking, and automation products — designed around real workflows rather than decorative screens."
+        eyebrow="PORTOFOLIO"
+        title="Proyek pilihan kami"
+        description="Lihat bagaimana kami membantu toko mengelola stok, sekolah mengadakan ujian, dan bengkel mengatur jadwal servis."
       />
       <SelectedWork limit={4} />
     </main>

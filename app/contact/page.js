@@ -3,27 +3,27 @@ import ContactForm from "@/components/ContactForm";
 import { site } from "@/data/site";
 
 export const metadata = {
-  title: "Contact",
-  description: "Start a software project with TOKOFILE."
+  title: "Kontak",
+  description: "Mulai proyek software bersama TOKOFILE."
 };
 
 export default function ContactPage() {
   return (
     <main>
       <PageIntro
-        eyebrow="START A PROJECT"
-        title="Tell us what needs to work better."
-        description="Share the business problem, the users, and what success should look like. We can turn that into a clear product direction."
+        eyebrow="MULAI PROYEK"
+        title="Apa yang ingin Anda bangun?"
+        description="Ceritakan kendala bisnis Anda, siapa yang akan menggunakan produknya, dan hasil yang ingin dicapai."
       />
 
       <section className="contact-layout section-pad">
         <div className="contact-aside">
           <div>
-            <span className="eyebrow">DIRECT CONTACT</span>
+            <span className="eyebrow">KONTAK LANGSUNG</span>
             <a className="large-email" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
           </div>
           <div>
-            <span className="eyebrow">LOCATION</span>
+            <span className="eyebrow">LOKASI</span>
             <p>Jakarta / Yogyakarta<br />Indonesia</p>
           </div>
         </div>

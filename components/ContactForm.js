@@ -5,35 +5,41 @@ import { ArrowUpRight, Check } from "lucide-react";
 import { site } from "@/data/site";
 
 export default function ContactForm() {
-  const [sent, setSent] = useState(false);
+  const [prepared, setPrepared] = useState(false);
 
   function handleSubmit(event) {
     event.preventDefault();
-    setSent(true);
+    const fields = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(fields.get("type") + " · " + fields.get("name"));
+    const body = encodeURIComponent([
+      fields.get("brief"), fields.get("name"), fields.get("company"), fields.get("email")
+    ].filter(Boolean).join("\n"));
+    setPrepared(true);
+    window.location.href = `mailto:${site.contactEmail}?subject=${subject}&body=${body}`;
   }
 
   return (
     <form className="contact-form" onSubmit={handleSubmit}>
       <div className="form-row">
         <label>
-          <span>Name</span>
-          <input required name="name" placeholder="Your name" />
+          <span>Nama</span>
+          <input required name="name" placeholder="Nama Anda" />
         </label>
         <label>
-          <span>Company</span>
-          <input name="company" placeholder="Company / brand" />
+          <span>Perusahaan</span>
+          <input name="company" placeholder="Perusahaan atau brand" />
         </label>
       </div>
 
       <div className="form-row">
         <label>
           <span>Email</span>
-          <input required type="email" name="email" placeholder="you@company.com" />
+          <input required type="email" name="email" placeholder="nama@perusahaan.com" />
         </label>
         <label>
-          <span>Project type</span>
-          <select name="type" defaultValue="">
-            <option value="" disabled>Select project</option>
+          <span>Jenis proyek</span>
+          <select required name="type" defaultValue="">
+            <option value="" disabled>Pilih jenis proyek</option>
             <option>Website / Commerce</option>
             <option>Custom Software</option>
             <option>SaaS / Mobile</option>
@@ -43,18 +49,18 @@ export default function ContactForm() {
       </div>
 
       <label>
-        <span>What are we building?</span>
-        <textarea required name="brief" rows="6" placeholder="Tell us the problem, goal, users, and expected timeline." />
+        <span>Gambaran proyek</span>
+        <textarea required name="brief" rows="6" placeholder="Jelaskan kendala, tujuan, pengguna, dan target waktu pengerjaan." />
       </label>
 
       <button className="button button-dark" type="submit">
-        Send project brief <ArrowUpRight size={18} />
+        Buka draf email <ArrowUpRight size={18} />
       </button>
 
-      {sent && (
+      {prepared && (
         <div className="form-success">
           <Check size={18} />
-          Demo form validated. Connect this form to your preferred email/API endpoint before production, or email{" "}
+          Kirim draf dari aplikasi email Anda. Jika aplikasi tidak terbuka, kirim brief ke{" "}
           <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
         </div>
       )}

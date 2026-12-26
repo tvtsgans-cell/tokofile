@@ -6,12 +6,11 @@ export default function Services() {
     <section className="services-section section-pad">
       <div className="section-heading section-heading-dark">
         <div>
-          <div className="eyebrow eyebrow-light">WHAT WE BUILD</div>
-          <h2>One partner from<br />idea to production.</h2>
+          <div className="eyebrow eyebrow-light">LAYANAN KAMI</div>
+          <h2>Layanan <em>studio</em></h2>
         </div>
         <p>
-          TOKOFILE combines the strategy of a product studio with the execution
-          speed of a focused software team.
+          Satu tim menangani strategi produk, desain UI, pengembangan, dan deployment.
         </p>
       </div>
 

@@ -2,37 +2,34 @@ import PageIntro from "@/components/PageIntro";
 import FadeIn from "@/components/FadeIn";
 
 export const metadata = {
-  title: "About",
-  description: "About TOKOFILE digital products and software studio."
+  title: "Tentang kami",
+  description: "Kenali TOKOFILE, studio software dan produk digital Indonesia."
 };
 
 export default function AboutPage() {
   return (
     <main>
       <PageIntro
-        eyebrow="ABOUT TOKOFILE"
-        title="Small enough to care. Technical enough to ship."
-        description="TOKOFILE is a digital product and software studio focused on turning business problems into clear, useful, production-ready products."
+        eyebrow="TENTANG TOKOFILE"
+        title="Tim di balik TOKOFILE"
+        description="Kami merancang dan mengembangkan software untuk membantu tim mengelola pekerjaan sehari-hari."
       />
 
       <section className="about-grid section-pad">
         <FadeIn>
           <div className="about-statement">
-            <span className="eyebrow">OUR POINT OF VIEW</span>
-            <h2>Design should make the product easier to trust. Engineering should make it easier to grow.</h2>
+            <span className="eyebrow">PRINSIP KAMI</span>
+            <h2>Produk harus mudah dipakai hari ini dan mudah dikembangkan esok hari.</h2>
           </div>
         </FadeIn>
 
         <FadeIn delay={0.1}>
           <div className="about-copy">
             <p>
-              We work at the intersection of product strategy, UI systems, backend engineering,
-              database design, deployment, and automation. The goal is not to decorate a business
-              idea. The goal is to make it usable.
+              Kami memulai setiap proyek dengan mempelajari cara tim Anda bekerja. Dari situ, kami menyusun strategi produk, mendesain UI, serta membangun backend, database, dan otomatisasi.
             </p>
             <p>
-              Our preferred engagements are projects where software directly improves speed,
-              visibility, customer experience, or the quality of operational decisions.
+              Kami berfokus pada hasil yang bisa Anda ukur, seperti waktu pemrosesan pesanan, kecepatan layanan pelanggan, dan ketepatan laporan.
             </p>
           </div>
         </FadeIn>
@@ -40,10 +37,10 @@ export default function AboutPage() {
 
       <section className="principles section-pad">
         {[
-          ["01", "Clarity over complexity", "Every interaction should earn its place."],
-          ["02", "Real workflows first", "We design around how the operation actually runs."],
-          ["03", "Production mindset", "Performance, maintainability, and deployment matter from day one."],
-          ["04", "Visible progress", "Work should be reviewable in real product increments."]
+          ["01", "Desain sederhana", "Setiap langkah punya tujuan yang jelas."],
+          ["02", "Alur kerja nyata", "Desain mengikuti cara tim Anda bekerja."],
+          ["03", "Siap digunakan", "Sejak awal, kami merencanakan performa, pemeliharaan, dan deployment."],
+          ["04", "Progres terukur", "Anda bisa mencoba hasilnya di setiap tahap."]
         ].map(([n, title, text]) => (
           <div className="principle" key={n}>
             <span>{n}</span><h3>{title}</h3><p>{text}</p>

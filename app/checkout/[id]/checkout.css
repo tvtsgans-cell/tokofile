@@ -1,0 +1,40 @@
+.checkout { padding-block:136px 110px; }
+.checkout .back, .pay-option, .qris summary, .qr-body a, .qr-total button {
+  display:flex; align-items:center; gap:10px; font-size:14px; font-weight:650;
+}
+.checkout .back { width:fit-content; color:var(--muted); margin-bottom:34px; }
+.checkout-grid { display:grid; grid-template-columns: 1fr minmax(380px, .86fr); align-items:start; gap:7%; }
+.checkout .preview { border-radius:20px; margin-bottom:30px; }
+.checkout .preview[data-product="sekolahverse"] { background-image:url(/school.webp); }
+.checkout .preview[data-product="erp-premium"] { background-image:url(/erp.webp); }
+.checkout .preview[data-product="tokofile-farm"] { background-image:url(/farm.webp); }
+.checkout h1,.checkout h2 { margin:0; font-size:clamp(34px,4vw,62px); line-height:1.08; font-weight:550; letter-spacing:-.05em; }
+.checkout h2 { font-size:clamp(26px,2.5vw,38px); }
+.checkout p,.qr-body li { color:var(--muted); line-height:1.6; }
+.pay-box { background:white; border:1px solid var(--line); padding:clamp(20px,3vw,44px); border-radius:22px; }
+.order-price,.qr-total { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:10px; }
+.order-price { margin:24px 0; font-size:15px; }
+.pay-option,.qris { border:1px solid var(--line); border-radius:14px; margin-block:12px; }
+.pay-option,.qris summary { padding:18px; }
+.pay-option svg:last-child { margin-left:auto; width:18px; }
+.pay-option svg,.qris summary svg { flex:none; }
+.unavailable { background:#f7f7f4; }
+.unavailable p { margin:4px 0 0; font-weight:450; font-size:13px; }
+a.pay-option:hover,.qris { border-color:var(--accent); }
+.qris summary { cursor:pointer; color:var(--accent); list-style:none; }
+.qris summary::after { content:"+"; margin-left:auto; font-size:21px; }
+.qris[open] summary::after { content:"−"; }
+.qr-body,.qris > p { padding:0 16px 16px; font-size:14px; }
+.qr-total button { background:none; border:0; padding:8px 0; font-size:12px; cursor:pointer; }
+.qr-body img { display:block; width:min(100%,320px); height:auto; margin:14px auto; }
+.qr-body a { justify-content:center; }
+.qr-body ol { padding-left:20px; }
+.qr-body li { margin-bottom:10px; }
+.qr-body p { text-align:center; overflow-wrap:anywhere; }
+.help-pay { display:inline-block; margin-top:10px; font-size:13px; text-decoration:underline; text-underline-offset:4px; }
+@media(max-width:820px) {
+  .checkout { padding-block:104px 68px; }
+  .checkout-grid { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .checkout .back { margin-bottom:22px; }
+  .checkout .preview { margin-bottom:18px; }
+}

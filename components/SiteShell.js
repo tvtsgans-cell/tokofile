@@ -8,13 +8,13 @@ import { useState } from "react";
 import { site } from "@/data/site";
 
 const nav = [
-  ["Products", "/products"],
+  ["Produk", "/products"],
   ["Mastery", "/#mastery"],
-  ["Free", "/free"],
-  ["Work", "/work"],
-  ["Services", "/services"],
-  ["About", "/about"],
-  ["Contact", "/contact"]
+  ["Gratis", "/free"],
+  ["Portofolio", "/work"],
+  ["Layanan", "/services"],
+  ["Tentang", "/about"],
+  ["Kontak", "/contact"]
 ];
 
 export default function SiteShell({ children }) {
@@ -23,15 +23,15 @@ export default function SiteShell({ children }) {
 
   return (
     <>
-      <header className="site-header">
+      <header className={pathname === "/" ? "site-header home-nav" : "site-header"}>
         <div className="nav-wrap">
-          <Link href="/" className="brand" aria-label="TOKOFILE home">
-            <span className="brand-mark">T</span>
+          <Link href="/" className="brand" aria-label="Beranda TOKOFILE">
+            <span className="brand-mark"></span>
             <span>{site.name}</span>
           </Link>
 
-          <nav className="desktop-nav" aria-label="Primary">
-            {nav.slice(0, 5).map(([label, href]) => (
+          <nav className="desktop-nav" aria-label="Navigasi utama">
+            {nav.slice(0, 6).map(([label, href]) => (
               <Link
                 href={href}
                 key={href}
@@ -43,13 +43,13 @@ export default function SiteShell({ children }) {
           </nav>
 
           <div className="nav-actions">
-            <Link href="/products" className="button button-small desktop-cta">
-              Explore products <ArrowUpRight size={16} />
+            <Link href="/contact" className="button button-small desktop-cta">
+              Hubungi kami <ArrowUpRight size={16} />
             </Link>
             <button
               className="menu-button"
               onClick={() => setOpen(true)}
-              aria-label="Open menu"
+              aria-label="Buka menu"
             >
               <Menu size={23} />
             </button>
@@ -68,20 +68,20 @@ export default function SiteShell({ children }) {
           >
             <div className="menu-top">
               <div className="brand brand-light">
-                <span className="brand-mark brand-mark-light">T</span>
+                <span className="brand-mark brand-mark-light"></span>
                 <span>{site.name}</span>
               </div>
               <button
                 className="menu-button menu-button-light"
                 onClick={() => setOpen(false)}
-                aria-label="Close menu"
+                aria-label="Tutup menu"
               >
                 <X size={24} />
               </button>
             </div>
 
             <div className="menu-grid">
-              <div className="menu-kicker">Navigate</div>
+              <div className="menu-kicker">Navigasi</div>
               <div className="menu-links">
                 {nav.map(([label, href], index) => (
                   <Link href={href} key={href} onClick={() => setOpen(false)}>
@@ -106,25 +106,26 @@ export default function SiteShell({ children }) {
       <footer className="footer">
         <div className="footer-main">
           <div>
-            <div className="eyebrow eyebrow-light">SOFTWARE FIRST · CUSTOM WHEN NEEDED</div>
-            <h2>Find a product.<br />Or build the right one.</h2>
+            <div className="eyebrow eyebrow-light">PROYEK CUSTOM</div>
+            <h2>Ceritakan kebutuhan<br /><em>tim Anda.</em></h2>
           </div>
-          <Link href="/products" className="footer-round-link" aria-label="Explore products">
+          <Link href="/contact" className="footer-round-link" aria-label="Hubungi kami">
             <ArrowUpRight size={32} />
           </Link>
         </div>
 
         <div className="footer-bottom">
           <div className="brand brand-light">
-            <span className="brand-mark brand-mark-light">T</span>
+            <span className="brand-mark brand-mark-light"></span>
             <span>{site.name}</span>
           </div>
           <div className="footer-links">
-            <Link href="/products">Products</Link>
-            <Link href="/free">Free</Link>
-            <Link href="/work">Work</Link>
-            <Link href="/services">Services</Link>
-            <Link href="/about">About</Link>
+            <Link href="/products">Produk</Link>
+            <Link href="/free">Gratis</Link>
+            <Link href="/work">Portofolio</Link>
+            <Link href="/services">Layanan</Link>
+            <Link href="/about">Tentang</Link>
+            <Link href="/contact">Kontak</Link>
           </div>
           <div>© 2026 TOKOFILE</div>
         </div>

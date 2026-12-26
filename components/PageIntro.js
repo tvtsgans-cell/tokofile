@@ -6,7 +6,7 @@ export default function PageIntro({ eyebrow, title, description }) {
       <FadeIn>
         <div className="eyebrow">{eyebrow}</div>
         <h1>{title}</h1>
-        <p>{description}</p>
+        {description && <p>{description}</p>}
       </FadeIn>
     </section>
   );

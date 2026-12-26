@@ -7,21 +7,10 @@ import { projects } from "@/data/site";
 export default function SelectedWork({ limit = 4 }) {
   return (
     <section className="work-section section-pad">
-      <div className="section-heading">
-        <div>
-          <div className="eyebrow">SELECTED WORK</div>
-          <h2>Built for real<br />business operations.</h2>
-        </div>
-        <p>
-          Product thinking from the first conversation to the final deploy.
-          Clear UI, focused systems, and engineering that respects the business.
-        </p>
-      </div>
-
       <div className="project-list">
         {projects.slice(0, limit).map((project, index) => (
           <FadeIn key={project.slug} delay={index * 0.04}>
-            <article className="project-card">
+            <article className="project-card" id={project.slug}>
               <div className="project-copy">
                 <div className="project-index">0{index + 1}</div>
                 <div>
@@ -35,7 +24,7 @@ export default function SelectedWork({ limit = 4 }) {
                     ))}
                   </div>
                 </div>
-                <Link href="/contact" className="round-link" aria-label={`Discuss ${project.name}`}>
+                <Link href="/contact" className="round-link" aria-label={`Diskusikan ${project.name}`}>
                   <ArrowUpRight size={22} />
                 </Link>
               </div>
@@ -46,8 +35,8 @@ export default function SelectedWork({ limit = 4 }) {
       </div>
 
       <div className="center-action">
-        <Link href="/work" className="button button-dark">
-          Explore all work <ArrowUpRight size={18} />
+        <Link href="/contact" className="button button-dark">
+          Diskusikan proyek <ArrowUpRight size={18} />
         </Link>
       </div>
     </section>

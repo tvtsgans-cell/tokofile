@@ -6,18 +6,17 @@ export default function Proof() {
       <FadeIn>
         <div className="proof-card">
           <div className="proof-quote">
-            “Good software is not the one with the most features. It is the one
-            that makes the right work feel obvious.”
+            “Software yang baik membuat pengguna tahu apa yang harus dilakukan selanjutnya.”
           </div>
           <div className="proof-meta">
             <div>
-              <span className="eyebrow">TOKOFILE PRINCIPLE</span>
-              <p>Useful first. Clear second. Memorable because both are true.</p>
+              <span className="eyebrow">PRINSIP TOKOFILE</span>
+              <p>Setiap fitur punya tujuan dan setiap langkah mudah dipahami.</p>
             </div>
             <div className="proof-stats">
-              <div><strong>01</strong><span>Product strategy</span></div>
-              <div><strong>02</strong><span>Premium UI system</span></div>
-              <div><strong>03</strong><span>Production engineering</span></div>
+              <div><strong>01</strong><span>Strategi produk</span></div>
+              <div><strong>02</strong><span>Sistem desain UI</span></div>
+              <div><strong>03</strong><span>Pengembangan software</span></div>
             </div>
           </div>
         </div>

@@ -1,4 +1,4 @@
-import { Download, Gift, Sparkles, ArrowUpRight } from "lucide-react";
+import { Download } from "lucide-react";
 import { freeProducts } from "@/data/freebies";
 
 function FreeCard({ product }) {
@@ -8,12 +8,12 @@ function FreeCard({ product }) {
       <div className="free-card-main">
         <div className="product-topline">
           <span>{product.category}</span>
-          <span>{product.limited ? "LIMITED FREE" : "FREE SOURCE"} · {product.size}</span>
+          <span>{product.limited ? "GRATIS TERBATAS" : "SOURCE CODE GRATIS"} · {product.size}</span>
         </div>
         <h2>{product.name}</h2>
         <p>{product.description}</p>
         <a className="free-download" href={product.download} download>
-          <Download size={16} /> Download source ZIP
+          <Download size={16} /> Unduh source code (ZIP)
         </a>
       </div>
     </article>
@@ -27,16 +27,15 @@ export default function FreeProducts() {
   return (
     <section className="free-products section-pad">
       <div className="free-note">
-        <Gift size={20} />
         <div>
-          <b>10 free source-code starters + cute limited mini apps.</b>
-          <p>No build step. Download, open, learn, modify, and use. The cute apps intentionally stay small and limited.</p>
+          <b>10 paket source code dan 6 aplikasi mini gratis.</b>
+          <p>Unduh ZIP, ekstrak isinya, lalu buka di browser tanpa proses build. Anda juga bisa mempelajari dan mengubah kodenya.</p>
         </div>
       </div>
 
       <div className="free-subhead">
-        <div className="eyebrow">STARTER SOURCE PACK</div>
-        <h2>10 useful tools to keep.</h2>
+        <div className="eyebrow">PAKET SOURCE CODE</div>
+        <h2>10 alat bantu sehari-hari</h2>
       </div>
       <div className="free-grid">
         {starters.map((product) => <FreeCard product={product} key={product.slug} />)}
@@ -44,27 +43,14 @@ export default function FreeProducts() {
 
       <div className="cute-free-header">
         <div>
-          <div className="eyebrow">CUTE FREE LAB · LIMITED</div>
-          <h2>Small apps that make people smile.</h2>
-          <p>Useful enough to share. Intentionally limited so the free tier stays light.</p>
+          <div className="eyebrow">APLIKASI MINI · EDISI TERBATAS</div>
+          <h2>6 aplikasi mini</h2>
         </div>
-        <Sparkles size={34} />
       </div>
       <div className="free-grid cute-free-grid">
         {cute.map((product) => <FreeCard product={product} key={product.slug} />)}
       </div>
 
-      <div className="free-upsell">
-        <div>
-          <span className="eyebrow eyebrow-light">READY FOR MORE?</span>
-          <h3>Start free. Upgrade when the problem becomes real.</h3>
-          <p>Browse TOKOFILE ready software, mastery links, or ask us to turn a starter into a production product.</p>
-        </div>
-        <div className="free-upsell-actions">
-          <a href="/products" className="button button-light">View products <ArrowUpRight size={18} /></a>
-          <a href="/#mastery" className="text-link text-link-light">Explore mastery</a>
-        </div>
-      </div>
     </section>
   );
 }

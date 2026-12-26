@@ -1,1 +1,15 @@
-import Link from "next/link"; import { ArrowUpRight, Gift } from "lucide-react"; export default function FreeStarterBanner(){return <section className="free-starter-wrap section-pad"><div className="free-starter-banner"><div className="free-starter-icon"><Gift size={28}/></div><div><span className="eyebrow">NEW TO TOKOFILE?</span><h2>10 free source-code tools + cute limited apps.</h2><p>Useful source-code starters plus Mood Buddy, Tiny Habit Pet, Water Buddy, Lunch Lottery, Compliment Button, and more.</p></div><Link href="/free" className="button button-dark">Explore free lab <ArrowUpRight size={18}/></Link></div></section>}
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+
+export default function FreeStarterBanner() {
+  return (
+    <section className="free-starter-wrap section-pad">
+      <div className="starter-strip">
+        <div>
+          <h2>10 paket source code dan 6 aplikasi mini</h2>
+        </div>
+        <Link href="/free" className="button">Unduh gratis <ArrowUpRight size={18}/></Link>
+      </div>
+    </section>
+  );
+}

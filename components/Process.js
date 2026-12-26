@@ -6,12 +6,11 @@ export default function Process() {
     <section className="process-section section-pad">
       <div className="process-intro">
         <div>
-          <div className="eyebrow">HOW WE WORK</div>
-          <h2>Less ceremony.<br />More momentum.</h2>
+          <div className="eyebrow">CARA KAMI BEKERJA</div>
+          <h2>Tahapan <em>proyek</em></h2>
         </div>
         <p>
-          A straightforward product process that keeps business goals,
-          design quality, and engineering decisions aligned.
+          Di setiap tahap, kami meninjau keputusan desain dan teknis bersama Anda agar hasilnya sesuai dengan tujuan bisnis.
         </p>
       </div>
 

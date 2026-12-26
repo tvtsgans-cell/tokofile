@@ -1,37 +1,37 @@
 export const shopMeta = {
-  name: "TOKOFILE on Shopee",
+  name: "TOKOFILE di Shopee",
   storeUrl: "https://shopee.co.id/tokofile",
   reportedProductCount: 60,
   rating: "4.9",
   checkedAt: "26 September 2026",
   note:
-    "Shopee reports 60 products. This website catalog includes products that are publicly discoverable/verified plus active TOKOFILE software products."
+    "Katalog berisi produk TOKOFILE yang telah diverifikasi dan software yang masih aktif."
 };
 
 export const productCategories = [
-  "All",
+  "Semua",
   "Software",
   "AI & Automation",
   "Source Code",
-  "Templates & Learning",
-  "Services",
-  "Music"
+  "Template & Panduan",
+  "Layanan",
+  "Musik"
 ];
 
 export const products = [
   {
     id: "sekolahverse",
     name: "SEKOLAHVERSE",
-    short: "School Digital Platform",
+    short: "Platform sekolah digital",
     category: "Software",
-    badge: "FLAGSHIP",
+    badge: "PENDIDIKAN",
     featured: true,
-    price: "View Shopee",
+    price: "Harga di Shopee",
     description:
-      "Platform sekolah digital all-in-one untuk LMS, RPP, tes minat bakat, playground, dan manajemen sekolah.",
+      "Kelola LMS, susun RPP, dan adakan tes minat bakat siswa dalam satu platform sekolah.",
     tags: ["LMS", "School OS", "Web App"],
     url: "https://shopee.co.id/SEKOLAHVERSE-Platform-Sekolah-Digital-All-In-One-LMS-Aplikasi-Web-RPP-Test-Minat-Bakat-MIBA-Manajemen-Sekolah-Playground-i.125694382.50663070122",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "erp-premium",
@@ -42,52 +42,52 @@ export const products = [
     featured: true,
     price: "Rp1.400.000–Rp2.600.000",
     description:
-      "ERP profesional dengan POS, inventory, finance, accounting, dan operasional bisnis dalam satu sistem.",
+      "Hubungkan POS, inventory, dan accounting untuk memantau transaksi dan keuangan bisnis.",
     tags: ["ERP", "POS", "Inventory", "Finance"],
     url: "https://shopee.co.id/ERP-Profesional-Lengkap-Premium-POS-Inventory-Finance-Accounting-Lisensi-Lifetime-i.125694382.42379949751",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "tokofile-farm",
     name: "TOKOFILE Farm",
-    short: "Livestock Management",
+    short: "Manajemen peternakan",
     category: "Software",
-    badge: "AGRI",
+    badge: "PETERNAKAN",
     featured: true,
-    price: "View Shopee",
+    price: "Harga di Shopee",
     description:
-      "Manajemen ternak, pakan, kesehatan, breeding, keuangan, dan laporan untuk operasional peternakan.",
+      "Pantau kesehatan ternak, kebutuhan pakan, perkembangbiakan, dan keuangan peternakan.",
     tags: ["Farm", "Livestock", "Finance"],
     url: "https://shopee.co.id/Aplikasi-Peternakan-Digital-TOKOFILE-Farm-Manajemen-Ternak-Pakan-Kesehatan-Breeding-Keuangan-Laporan-i.125694382.48915693645",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "catering-production-os",
     name: "Catering Production OS",
-    short: "Catering Operations",
+    short: "Operasional katering",
     category: "Software",
     badge: "F&B",
     featured: true,
-    price: "View Shopee",
+    price: "Harga di Shopee",
     description:
-      "Sistem pesanan, produksi dapur, stok bahan, delivery, operasional, dan laporan untuk bisnis catering.",
+      "Atur pesanan katering, jadwal produksi dapur, persediaan bahan, dan pengiriman.",
     tags: ["Orders", "Kitchen", "Inventory"],
     url: "https://shopee.co.id/Aplikasi-Catering-Katering-Lengkap-Catering-Production-OS-Pesanan-Produksi-Dapur-Stok-Bahan-Delivery-Operasional-Laporan-i.125694382.40883461017",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "klinik-terapis",
     name: "Klinik Terapis",
-    short: "Clinic Management",
+    short: "Manajemen klinik",
     category: "Software",
-    badge: "HEALTH",
+    badge: "KESEHATAN",
     featured: true,
     price: "Rp1.502.000",
     description:
-      "Booking pasien, rekam medis, jadwal terapi, kasir, dan operasional klinik pada desktop Windows / web.",
+      "Kelola jadwal terapi, booking pasien, rekam medis, dan pembayaran melalui Windows atau web.",
     tags: ["Booking", "Medical Record", "Cashier"],
     url: "https://shopee.co.id/Aplikasi-Klinik-Terapis-Lifetime-Lisensi-Desktop-Windows-Web-Sistem-Booking-Pasien-Rekam-Medis-Jadwal-Terapi-Kasir-i.125694382.48907652894",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "tokoclip",
@@ -96,54 +96,54 @@ export const products = [
     category: "AI & Automation",
     badge: "CREATOR",
     featured: true,
-    price: "View Shopee",
+    price: "Harga di Shopee",
     description:
-      "Otomatisasi clipping video, ringkasan, subtitle, dan download workflow untuk creator dan content operation.",
+      "Buat klip video, ringkasan, dan subtitle secara otomatis, lalu unduh hasilnya.",
     tags: ["Video", "Automation", "Subtitle"],
     url: "https://shopee.co.id/%28DISKON-LIFETIME%29-AUTO-CLIPING-Aplikasi-Otomatisasi-Klip-Video-Ringkasan-Subtitle-Unduh-Tanpa-Watermark-TokoClip-i.125694382.43032635276",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "tokofile-rosok",
     name: "TOKOFILE Rosok",
-    short: "Secondhand Trading OS",
+    short: "Jual beli barang bekas",
     category: "Software",
     badge: "TRADING",
     featured: true,
     price: "Rp55.000",
     description:
-      "Aplikasi jual-beli barang bekas/rongsok dengan stok, transaksi, keuangan, dan laporan.",
+      "Catat pembelian dan penjualan barang bekas, pantau stok, dan susun laporan keuangan.",
     tags: ["Stock", "Transactions", "Reports"],
     url: "https://shopee.co.id/TOKOFILE-Rosok-Aplikasi-Jual-Beli-Barang-Bekas-Rongsok-Stok-Transaksi-Keuangan-Laporan-i.125694382.48415840812",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "koperasi-digital",
     name: "Koperasi Digital",
-    short: "Cooperative Management",
+    short: "Manajemen koperasi",
     category: "Software",
     badge: "FINANCE",
     featured: true,
     price: "Rp170.000",
     description:
-      "Data anggota, simpanan, pinjaman, kas, dan laporan dalam aplikasi manajemen koperasi siap pakai.",
+      "Kelola data anggota, simpanan, pinjaman, serta laporan kas koperasi.",
     tags: ["Members", "Savings", "Loans"],
     url: "https://shopee.co.id/Software-Manajemen-Koperasi-Digital-Siap-Pakai-Data-Anggota-Simpanan-Pinjaman-Kas-Laporan-TOKOFILE-i.125694382.41679387101",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "kostflow",
     name: "KostFlow Pro",
-    short: "Property & Room Management",
+    short: "Manajemen properti dan kamar",
     category: "Software",
     badge: "PROPERTY",
     featured: false,
     price: "Rp140.000",
     description:
-      "Manajemen kost, hotel, homestay, villa, kontrakan, atau apartemen: kamar, penghuni, tagihan, dan keuangan.",
+      "Pantau ketersediaan kamar, data penghuni, tagihan, dan pembayaran untuk kos atau penginapan.",
     tags: ["Property", "Billing", "Rooms"],
     url: "https://shopee.co.id/tokofile?entryPoint=ShopBySearch&searchKeyword=kost",
-    action: "Search on Shopee"
+    action: "Cari di Shopee"
   },
   {
     id: "ai-notulen",
@@ -154,10 +154,10 @@ export const products = [
     featured: false,
     price: "Rp75.000",
     description:
-      "Aplikasi bantu catatan rapat dan ringkasan otomatis untuk meeting dan dokumentasi tim.",
+      "Buat notulen dan ringkasan rapat otomatis agar tim mudah meninjau kembali hasil diskusi.",
     tags: ["Meeting", "Summary", "AI"],
     url: "https://shopee.co.id/TOKOFILE-AI-Notulen-Meeting-Aplikasi-Bantu-Catatan-Rapat-Ringkasan-Otomatis-Panduan-Indonesia-i.125694382.43032298579",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "stock-floating",
@@ -166,26 +166,26 @@ export const products = [
     category: "Software",
     badge: "FINTECH",
     featured: false,
-    price: "View Shopee",
+    price: "Harga di Shopee",
     description:
-      "Aplikasi floating screen untuk memonitor saham dan watchlist dengan tampilan praktis.",
+      "Pantau harga saham dalam watchlist melalui jendela kecil yang tetap terlihat saat Anda bekerja.",
     tags: ["Stocks", "Watchlist", "Desktop"],
     url: "https://shopee.co.id/Aplikasi-Saham-Floating-Screen-Premium-Lifetime-Access-Monitor-Saham-Praktis-untuk-Trading-Watchlist-i.125694382.53507072471",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "bukuapps",
     name: "BukUAPPS",
-    short: "Interactive Book Library",
+    short: "Perpustakaan interaktif",
     category: "Software",
     badge: "READING",
     featured: false,
     price: "Rp25.000",
     description:
-      "Aplikasi baca buku berbasis scroll dengan fitur tanya buku dan akses library.",
+      "Baca koleksi buku dengan menggulir halaman dan ajukan pertanyaan tentang isinya.",
     tags: ["Books", "Library", "Interactive"],
     url: "https://shopee.co.id/BukUAPPS-Aplikasi-Baca-Buku-Scroll-Tanya-Buku-Lifetime-Access-Book-App-Library-TOKOFILE-i.125694382.47656327896",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "ai-studio",
@@ -196,24 +196,24 @@ export const products = [
     featured: false,
     price: "Rp180.000",
     description:
-      "Aplikasi AI lokal untuk laptop/PC untuk workflow gambar, video, musik, dan website secara lokal/offline.",
+      "Jalankan AI secara lokal di komputer untuk membuat gambar, video, musik, dan website.",
     tags: ["Local AI", "Creative", "Offline"],
     url: "https://shopee.co.id/AI-Studio-%E2%80%93-Aplikasi-AI-Lokal-di-Laptop-PC-Generate-Gambar-Video-Musik-Website-Tanpa-Limit-Full-Offline-i.125694382.46352341322",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "psikotes",
     name: "Psikotes Kerja",
-    short: "Practice Test App",
+    short: "Aplikasi latihan psikotes",
     category: "Software",
     badge: "EDUCATION",
     featured: false,
     price: "Rp70.000",
     description:
-      "Aplikasi latihan psikotes untuk persiapan tes kerja, BUMN, CPNS, dan swasta.",
+      "Berlatih menghadapi psikotes untuk seleksi BUMN, CPNS, dan perusahaan swasta.",
     tags: ["Psychotest", "Training", "Education"],
     url: "https://shopee.co.id/Aplikasi-Latihan-Psikotes-Kerja-2025-Paket-Sukses-Lolos-Tes-BUMN-CPNS-Swasta-i.125694382.26938399020",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "tokopro",
@@ -222,40 +222,40 @@ export const products = [
     category: "Software",
     badge: "TOKOFILE LAB",
     featured: true,
-    price: "Contact us",
+    price: "Hubungi kami",
     description:
-      "POS, inventory, purchasing, reporting, dan daily retail operations dalam satu sistem.",
+      "Kelola transaksi kasir, stok, pembelian, dan laporan penjualan harian dalam satu sistem POS.",
     tags: ["POS", "Retail", "Inventory"],
     url: "/contact",
-    action: "Discuss product"
+    action: "Diskusikan produk"
   },
   {
     id: "neonuji",
     name: "NeonUji",
-    short: "Online Examination",
+    short: "Ujian online",
     category: "Software",
     badge: "TOKOFILE LAB",
     featured: false,
-    price: "Contact us",
+    price: "Hubungi kami",
     description:
-      "Platform ujian online dengan dashboard admin, peserta, scoring, dan monitoring hasil.",
+      "Selenggarakan ujian online dengan dashboard untuk mengelola peserta, penilaian, dan hasil ujian.",
     tags: ["Exam", "Scoring", "Dashboard"],
     url: "/contact",
-    action: "Discuss product"
+    action: "Diskusikan produk"
   },
   {
     id: "booking-bengkel",
     name: "Booking Bengkel",
-    short: "Workshop Booking",
+    short: "Booking servis bengkel",
     category: "Software",
     badge: "TOKOFILE LAB",
     featured: false,
-    price: "Contact us",
+    price: "Hubungi kami",
     description:
-      "Booking pelanggan, antrean bengkel, workflow teknisi, status service, dan reporting.",
+      "Kelola booking, antrean, tugas teknisi, dan status servis kendaraan.",
     tags: ["Booking", "Workshop", "CRM"],
     url: "/contact",
-    action: "Discuss product"
+    action: "Diskusikan produk"
   },
 
   {
@@ -267,10 +267,10 @@ export const products = [
     featured: false,
     price: "Rp20.000–Rp140.000",
     description:
-      "Library template n8n untuk otomatisasi WhatsApp, trading, YouTube, AI workflow, dan integrasi.",
+      "Gunakan template n8n untuk integrasi WhatsApp, trading, YouTube, dan otomatisasi dengan AI.",
     tags: ["n8n", "Workflow", "Automation"],
     url: "https://shopee.co.id/8000-TEMPLATE-n8n-AI-TERLENGKAP-OTOMATISASI-WhatsApp-Trading-Youtube-UPDATE-MINGGUAN-i.125694382.26037996840",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "ml-source-code",
@@ -281,10 +281,10 @@ export const products = [
     featured: false,
     price: "Rp180.000",
     description:
-      "Koleksi project Python, AI, deep learning, NLP, computer vision, dan portfolio data science.",
+      "Pelajari proyek Python, deep learning, NLP, dan computer vision untuk portofolio data science Anda.",
     tags: ["Python", "ML", "Computer Vision"],
     url: "https://shopee.co.id/2000-Source-Code-Data-Scientist-Machine-Learning-%28Python-AI-Deep-Learning-NLP-Computer-Vision-Portfolio-Project-Lengkap%29-i.125694382.51501498007",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "mobile-source-code",
@@ -295,10 +295,10 @@ export const products = [
     featured: false,
     price: "Rp190.000",
     description:
-      "Koleksi full project mobile Android/iOS dengan variasi use case dan UI siap dikembangkan.",
+      "Kembangkan aplikasi Android dan iOS dari contoh proyek lengkap dengan beragam desain UI.",
     tags: ["Android", "iOS", "Mobile"],
     url: "https://shopee.co.id/1000-Source-Code-Mobile-App-Siap-Pakai-%E2%80%93-Android-iOS-Full-Project-UI-Premium-Update-Lifetime-i.125694382.53901952009",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "web3-source-code",
@@ -309,185 +309,187 @@ export const products = [
     featured: false,
     price: "Rp120.000",
     description:
-      "Bundle Solidity, smart contract, NFT marketplace, DeFi, wallet, DApp, DAO, dan project Web3.",
+      "Pelajari Solidity dan smart contract melalui proyek NFT marketplace, DeFi, wallet, DApp, dan DAO.",
     tags: ["Solidity", "Web3", "DApp"],
     url: "https://shopee.co.id/1000-Source-Code-Project-Web3-Blockchain-%E2%80%93-Smart-Contract-Solidity-NFT-Marketplace-DeFi-Crypto-Wallet-DApp-DAO-Metaverse-Full-Bundle-i.125694382.55401962882",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "super-bundle",
     name: "TOKOFILE Super Bundle",
-    short: "1M+ Digital Files",
-    category: "Templates & Learning",
+    short: "Lebih dari 1 juta file digital",
+    category: "Template & Panduan",
     badge: "BUNDLE",
     featured: false,
     price: "Rp110.000",
     description:
-      "Bundle produk digital berisi template AI, n8n, source code, website, app, musik, dan spreadsheet.",
+      "Dapatkan template AI, workflow n8n, source code, website, aplikasi, musik, dan spreadsheet.",
     tags: ["Bundle", "Templates", "Digital"],
     url: "https://shopee.co.id/SUPER-DISKON%21-TOKOFILE-Super-Bundle-Produk-Digital-Premium-1-Juta-File-Template-AI-n8n-Source-Code-Website-App-Musik-Spreadsheet-1-Harga-Hemat-i.125694382.54612982623",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "spreadsheet-ultimate",
     name: "Spreadsheet Ultimate",
     short: "Finance Template Pack",
-    category: "Templates & Learning",
+    category: "Template & Panduan",
     badge: "SPREADSHEET",
     featured: false,
     price: "Rp15.000",
     description:
-      "Template keuangan otomatis untuk UMKM/pribadi: budget planner, catatan pengeluaran, laporan, dan dashboard.",
+      "Susun anggaran pribadi atau UMKM, catat pengeluaran, dan pantau laporan melalui dashboard.",
     tags: ["Finance", "Spreadsheet", "UMKM"],
     url: "https://shopee.co.id/%28DISKON-GILA%21%29-TOKOFILE-Spreadsheet-Ultimate-Template-Spreadsheet-Keuangan-Otomatis-UMKM-Pribadi-Budget-Planner-Catatan-Pengeluaran-Laporan-Dashboard-Finansial-i.125694382.49212556274",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "ai-influencer",
     name: "AI Influencer Realistis",
     short: "Prompt & Workflow Kit",
-    category: "Templates & Learning",
+    category: "Template & Panduan",
     badge: "AI CREATOR",
     featured: false,
     price: "Rp89.000",
     description:
-      "Metode, prompt, dan workflow untuk membuat AI influencer/UGC video secara realistis.",
+      "Pelajari teknik prompt dan workflow untuk membuat video AI influencer dan UGC yang realistis.",
     tags: ["Prompt", "UGC", "AI Creator"],
     url: "https://shopee.co.id/TOKOFILE-%E2%80%93-AI-Influencer-Realistis-Metode-Gratis-Template-Prompt-Workflow-%28ID%29-UGC-Video-i.125694382.43779040460",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "mastering-ai-employee",
     name: "Mastering AI Employee",
     short: "AI Productivity Ebook",
-    category: "Templates & Learning",
+    category: "Template & Panduan",
     badge: "EBOOK",
     featured: false,
     price: "Rp60.000",
     description:
-      "Panduan premium penggunaan AI untuk kerja, bisnis, dan produktivitas.",
+      "Pelajari cara menggunakan AI untuk menyelesaikan tugas harian dan meningkatkan produktivitas tim.",
     tags: ["Ebook", "AI", "Productivity"],
     url: "https://shopee.co.id/MASTERING-AI-EMPLOYEE-Ebook-Premium-Panduan-AI-untuk-Kerja-Bisnis-Produktivitas-TOKOFILE-i.125694382.43229277952",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "lightroom-preset",
     name: "Lightroom Preset + AI Prompt",
     short: "Creator Visual Pack",
-    category: "Templates & Learning",
+    category: "Template & Panduan",
     badge: "CREATOR",
     featured: false,
     price: "Rp39.000",
     description:
-      "100+ Lightroom preset premium plus AI prompt foto cinematic/aesthetic untuk mobile dan PC.",
+      "Gunakan lebih dari 100 preset Lightroom dan prompt AI untuk mengolah foto di ponsel atau komputer.",
     tags: ["Lightroom", "Photo", "Prompt"],
     url: "https://shopee.co.id/100-Lightroom-Preset-Premium-AI-Prompt-Foto-Cinematic-Aesthetic-Filter-Foto-Viral-Mobile-PC-i.125694382.55455019676",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "mastering-suno",
     name: "Mastering SUNO AI",
     short: "AI Music Learning",
-    category: "Templates & Learning",
+    category: "Template & Panduan",
     badge: "MUSIC AI",
     featured: false,
     price: "Rp60.000",
     description:
-      "Materi premium untuk produser musik dan creator yang menggunakan workflow SUNO AI.",
+      "Pelajari alur produksi musik dengan SUNO AI untuk produser dan kreator konten.",
     tags: ["SUNO", "Music AI", "Learning"],
     url: "https://shopee.co.id/MASTERING-SUNO-AI-%E2%80%93-PREMIUM-UNTUK-PRODUSER-MUSIK-AI-i.125694382.41918913302",
-    action: "View product"
+    action: "Lihat produk"
   },
   {
     id: "suno-trial",
     name: "SUNO AI Trial",
-    short: "Quick Access",
-    category: "Templates & Learning",
+    short: "Akses cepat",
+    category: "Template & Panduan",
     badge: "AI MUSIC",
     featured: false,
     price: "Rp6.000–Rp12.000",
     description:
-      "Pilihan trial cepat untuk mencoba workflow SUNO AI.",
-    tags: ["SUNO", "Trial", "Music"],
+      "Coba fitur SUNO AI dengan pilihan akses uji coba.",
+    tags: ["SUNO", "Trial", "Musik"],
     url: "https://shopee.co.id/SUNO-AI-MURAH-TRIAL-COBA-CEPAT-%28Selalu-Ready%29-i.125694382.43454031817",
-    action: "View product"
+    action: "Lihat produk"
   },
 
   {
     id: "custom-app-dev",
     name: "Custom App Development",
     short: "Desktop · Mobile · Web",
-    category: "Services",
+    category: "Layanan",
     badge: "SERVICE",
     featured: false,
-    price: "From Rp1.310.000",
+    price: "Mulai Rp1.310.000",
     description:
-      "Jasa pembuatan aplikasi desktop, mobile, website, SaaS, toko online, dan landing page.",
+      "Pesan aplikasi desktop, mobile, website, SaaS, toko online, atau landing page sesuai kebutuhan bisnis.",
     tags: ["Custom App", "SaaS", "Web"],
     url: "https://shopee.co.id/Jasa-Pembuatan-Aplikasi-Dekstop-Mobile-Website-Cepat-Berkualitas-SAAS-TOKO-ONLINE-Landing-Page-Profesional-TOKOFILE-i.125694382.43413679579",
-    action: "View service"
+    action: "Lihat layanan"
   },
   {
     id: "website-service",
     name: "Website & Clone Service",
     short: "Business Website",
-    category: "Services",
+    category: "Layanan",
     badge: "SERVICE",
     featured: false,
     price: "Rp198.000",
     description:
-      "Landing page, company profile, toko online, WordPress, redesign, perbaikan, dan custom web.",
+      "Pembuatan dan perbaikan website, mulai dari company profile dan WordPress hingga toko online.",
     tags: ["Website", "Landing Page", "Redesign"],
     url: "https://shopee.co.id/TOKOFILE-Jasa-Pembuatan-Clone-Replikasi-Website-Bisnis-UMKM-Landing-Page-Company-Profile-Toko-Online-WordPress-Redesign-Perbaikan-Custom-Web-i.125694382.40556278871",
-    action: "View service"
+    action: "Lihat layanan"
   },
   {
     id: "music-custom",
     name: "Custom Music Production",
     short: "Song · Jingle · Backsound",
-    category: "Music",
+    category: "Musik",
     badge: "SONICVELOCITY",
     featured: false,
     price: "Rp600.000",
     description:
-      "Jasa produksi lagu, musik custom, backsound, jingle, TikTok, dan YouTube.",
-    tags: ["Music", "Jingle", "Commercial"],
+      "Pesan lagu, jingle, atau musik latar untuk TikTok, YouTube, dan kebutuhan brand.",
+    tags: ["Musik", "Jingle", "Commercial"],
     url: "https://shopee.co.id/tokofile?entryPoint=ShopBySearch&searchKeyword=musik",
-    action: "Search on Shopee"
+    action: "Cari di Shopee"
   },
   {
     id: "music-original",
     name: "Original Song Production",
-    short: "100% Custom Song",
-    category: "Music",
+    short: "Lagu custom",
+    category: "Musik",
     badge: "SONICVELOCITY",
     featured: false,
     price: "Rp260.000",
     description:
-      "Produksi musik original custom dengan genre bebas dan opsi penggunaan komersial.",
+      "Pesan lagu orisinal dengan genre pilihan Anda dan opsi penggunaan komersial.",
     tags: ["Original", "Song", "Commercial"],
     url: "https://shopee.co.id/tokofile?entryPoint=ShopBySearch&searchKeyword=musik",
-    action: "Search on Shopee"
+    action: "Cari di Shopee"
   },
   {
     id: "music-distribution",
     name: "Music Distribution",
-    short: "Release Service",
-    category: "Music",
+    short: "Layanan rilis musik",
+    category: "Musik",
     badge: "SONICVELOCITY",
     featured: false,
     price: "Rp150.000",
     description:
-      "Jasa penerbitan/distribusi lagu ke platform musik dan sosial media.",
-    tags: ["Distribution", "Release", "Music"],
+      "Terbitkan dan distribusikan lagu ke platform musik dan media sosial.",
+    tags: ["Distribution", "Release", "Musik"],
     url: "https://shopee.co.id/tokofile?entryPoint=ShopBySearch&searchKeyword=penerbitan%20lagu",
-    action: "Search on Shopee"
+    action: "Cari di Shopee"
   }
 ];
 
 export const featuredSoftware = products.filter(
   (product) => product.featured && ["Software", "AI & Automation"].includes(product.category)
 );
+
+export const mainProducts = featuredSoftware.slice(0, 6);
 
 export const softwareProducts = products.filter(
   (product) => ["Software", "AI & Automation"].includes(product.category)
